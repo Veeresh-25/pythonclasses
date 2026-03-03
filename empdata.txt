@@ -1,0 +1,5 @@
+empdata
+
+Veeresh     1
+Veeresh     1
+Mahesh      2
